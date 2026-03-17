@@ -1,0 +1,262 @@
+ 🧠 Smart Seizure Detection Web App
+
+A stunning, futuristic AI-powered EEG analysis application for seizure detection with medical-grade UI design.
+
+![Medical AI Theme](https://img.shields.io/badge/Theme-Medical%20AI-0EA5E9)
+![React](https://img.shields.io/badge/React-19.0.0-61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38BDF8)
+
+## 🌟 Features
+
+### Multi-Format EEG File Support
+Accepts 10 different EEG file formats:
+- `.npy` - NumPy arrays
+- `.edf` - European Data Format
+- `.csv` - Comma-separated values
+- `.txt` - Text files
+- `.mat` - MATLAB files
+- `.fif` - Neuromag FIF
+- `.set` - EEGLAB
+- `.bdf` - BioSemi Data Format
+- `.gdf` - General Data Format
+- `.cnt` - Neuroscan
+
+### 🎨 Stunning UI Design
+- **Glassmorphism Effects**: Modern frosted glass aesthetic
+- **Animated Brainwave Background**: Dynamic canvas-based visualization
+- **Medical-Grade Color Theme**: Ocean blue & teal palette
+- **Responsive Design**: Works on all devices
+- **Smooth Animations**: Hover effects, transitions, and micro-interactions
+
+### 🚀 Technology Stack
+
+**Frontend:**
+- React 19.0.0
+- TailwindCSS 3.4
+- Shadcn/ui Components
+- Lucide React Icons
+- Axios for API calls
+- React Router DOM
+
+**Backend:**
+- FastAPI (Python)
+- MongoDB Database
+- File upload handling
+
+## 📁 Project Structure
+
+```
+/app/
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── ui/               # Shadcn UI components
+│   │   │   ├── HeroSection.jsx   # Main hero with branding
+│   │   │   ├── UploadSection.jsx # Multi-format file upload
+│   │   │   ├── ResultSection.jsx # Prediction results display
+│   │   │   ├── BrainwaveBackground.jsx # Animated background
+│   │   │   ├── InfoSection.jsx   # Features and process
+│   │   │   └── Footer.jsx        # Footer section
+│   │   ├── pages/
+│   │   │   └── HomePage.jsx      # Main page component
+│   │   ├── App.js                # App entry point
+│   │   ├── index.css             # Design system tokens
+│   │   └── lib/
+│   │       └── utils.js          # Utility functions
+│   ├── package.json
+│   ├── tailwind.config.js        # Tailwind configuration
+│   └── .env                      # Environment variables
+├── backend/
+│   ├── main.py                   # FastAPI server
+│   ├── requirements.txt          # Python dependencies
+│   └── .env                      # Backend environment variables
+└── README.md                     # This file
+```
+
+## 🛠️ Installation & Setup
+
+### Prerequisites
+- Node.js 18+ and Yarn
+- Python 3.9+
+- MongoDB (optional, for database features)
+
+### Frontend Setup
+
+1. **Navigate to frontend directory:**
+```bash
+cd frontend
+```
+
+2. **Install dependencies:**
+```bash
+yarn install
+```
+
+3. **Create `.env` file:**
+```bash
+# frontend/.env
+REACT_APP_BACKEND_URL=http://localhost:8000
+```
+
+4. **Start development server:**
+```bash
+yarn start
+```
+
+Frontend will run on `http://localhost:3000`
+
+### Backend Setup
+
+1. **Navigate to backend directory:**
+```bash
+cd backend
+```
+
+2. **Create virtual environment:**
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+3. **Install dependencies:**
+```bash
+pip install -r requirements.txt
+```
+
+4. **Create `.env` file:**
+```bash
+# backend/.env
+MONGO_URL=mongodb://localhost:27017/seizure_detection
+```
+
+5. **Start FastAPI server:**
+```bash
+uvicorn main:app --reload --host 0.0.0.0 --port 8000
+```
+
+Backend will run on `http://localhost:8000`
+
+## 🎯 Usage
+
+1. **Open the application** in your browser at `http://localhost:3000`
+
+2. **Upload an EEG file**:
+   - Click the upload area or drag & drop
+   - Select any supported EEG format
+   - File size will be displayed
+
+3. **Click \"Predict Seizure\"**:
+   - AI analyzes the brainwave patterns
+   - Loading animation during processing
+   - Results displayed with confidence score
+
+4. **View Results**:
+   - Green card: No seizure detected (safe)
+   - Red card: Seizure detected (alert)
+   - Confidence percentage
+   - Medical recommendations
+
+## 🎨 Design System
+
+### Color Palette
+- **Primary**: Ocean Blue `hsl(203, 89%, 53%)`
+- **Secondary**: Medical Teal `hsl(174, 62%, 47%)`
+- **Success**: Safe Green `hsl(142, 76%, 36%)`
+- **Warning**: Alert Red `hsl(0, 84%, 60%)`
+- **Background**: Light Gray `hsl(215, 28%, 97%)`
+
+### Typography
+- **Headings**: Space Grotesk (bold, modern)
+- **Body**: Inter (clean, readable)
+
+### Effects
+- Glassmorphism with backdrop blur
+- Subtle glow effects on cards
+- Smooth transitions (0.3s cubic-bezier)
+- Floating animations for icons
+
+## 🔌 API Endpoints
+
+### POST `/api/predict`
+Upload EEG file and get seizure prediction
+
+**Request:**
+```javascript
+FormData {
+  file: File (any supported EEG format)
+}
+```
+
+**Response:**
+```json
+{
+  \"prediction\": \"seizure\" | \"non-seizure\",
+  \"probability\": 0.8723
+}
+```
+
+## 🧪 Testing
+
+The application has been thoroughly tested:
+- ✅ Hero section visual elements
+- ✅ Multi-format file upload
+- ✅ Interactive upload zone
+- ✅ Glassmorphism effects
+- ✅ Brainwave animations
+- ✅ Responsive design
+- ✅ All UI components
+
+## 📦 Deployment
+
+### Frontend (Vercel/Netlify)
+```bash
+cd frontend
+yarn build
+# Deploy the 'build' folder
+```
+
+### Backend (Heroku/Railway/DigitalOcean)
+```bash
+cd backend
+# Configure your hosting platform
+# Set environment variables
+# Deploy with Python/FastAPI runtime
+```
+
+## 🔒 Environment Variables
+
+### Frontend
+- `REACT_APP_BACKEND_URL`: Backend API URL
+
+### Backend
+- `MONGO_URL`: MongoDB connection string (optional)
+
+## 🤝 Contributing
+
+This is a prototype application. For production use:
+1. Add proper authentication
+2. Implement rate limiting
+3. Add comprehensive error handling
+4. Set up proper logging
+5. Add unit and integration tests
+6. Implement HIPAA compliance measures
+
+## 📄 License
+
+This project is for educational and research purposes.
+
+## ⚠️ Disclaimer
+
+This tool is for research purposes and should not replace professional medical advice. Always consult with qualified healthcare professionals for medical diagnosis and treatment.
+
+## 🙏 Acknowledgments
+
+- Design inspired by modern medical AI applications
+- UI components powered by Shadcn/ui
+- Icons from Lucide React
+- Built with React and FastAPI
+
+## 📞 Support
+
+For issues or questions, please refer to the documentation or create an issue in the repository.
