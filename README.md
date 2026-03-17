@@ -17,10 +17,14 @@ It enables users to upload EEG data and receive:
 ---
 
 ## ✨ Key Features
-
+<img width="1920" height="1020" alt="Screenshot 2026-03-17 200053" src="https://github.com/user-attachments/assets/e3ce48ed-8ccc-4621-ba2e-c0723218c5a5" />
 * EEG file upload and preprocessing
+ <img width="1920" height="1020" alt="Screenshot 2026-03-17 200305" src="https://github.com/user-attachments/assets/a30a1d9c-5d61-4833-8720-f06178f37e5d" />
 * Automated seizure detection with confidence scoring
+<img width="1920" height="1020" alt="Screenshot 2026-03-17 200319" src="https://github.com/user-attachments/assets/963757a9-f8cb-4d7d-b6dd-f8c38e8d99ac" />
 * Explainable AI using Agentic AI (LLM-based interpretation)
+<img width="1920" height="1020" alt="Screenshot 2026-03-17 200342" src="https://github.com/user-attachments/assets/68168548-be65-43c7-bef2-6fbd53f52d90" />
+
 * Full-stack architecture (FastAPI + React)
 * Modular and scalable system design
 
