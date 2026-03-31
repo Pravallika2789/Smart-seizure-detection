@@ -62,14 +62,10 @@ It:
 ---
 
 ## ⚙️ How It Works
-![alt text](image-1.png)
 1. User uploads an EEG file (`.edf`)
-![alt text](image-1.png)
 2. Backend preprocesses signals and extracts features
 3. Agentic AI generates an explanation
-4. Results are displayed on the dashboard
-![alt text](image-2.png)
-![alt text](image-3.png)
+4. Results are displayed on the dashboard.
 ---
 
 ## ⚠️ Disclaimer
